@@ -1,0 +1,16 @@
+{
+  "recipes": {
+    "insert_cartridge_factory": "xluke44.meecreeps.items.InsertCartridgeFactory",
+    "remove_cartridge_factory": "xluke44.meecreeps.items.RemoveCartridgeFactory",
+    "interdimensional_cartridge_factory": "xluke44.meecreeps.items.InterdimensionalCartridgeFactory",
+    "intradimensional_cartridge_factory": "xluke44.meecreeps.items.IntradimensionalCartridgeFactory",
+    "intradimensional_cartridge_refill_factory": "xluke44.meecreeps.items.IntradimensionalCartridgeRefillFactory",
+    "intradimensional_empty_cartridge_factory": "xluke44.meecreeps.items.IntradimensionalEmptyCartridgeFactory",
+    "extradimensional_cartridge_factory": "xluke44.meecreeps.items.ExtradimensionalCartridgeFactory",
+    "extradimensional_cartridge_refill_factory": "xluke44.meecreeps.items.ExtradimensionalCartridgeRefillFactory",
+    "extradimensional_empty_cartridge_factory": "xluke44.meecreeps.items.ExtradimensionalEmptyCartridgeFactory",
+    "hyperdimensional_cartridge_factory": "xluke44.meecreeps.items.HyperdimensionalCartridgeFactory",
+    "hyperdimensional_cartridge_refill_factory": "xluke44.meecreeps.items.HyperdimensionalCartridgeRefillFactory",
+    "portal_spawner_recipe": "xluke44.meecreeps.items.PortalSpawnerRecipeFactory"
+  }
+}
