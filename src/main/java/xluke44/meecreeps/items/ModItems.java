@@ -1,0 +1,42 @@
+package xluke44.meecreeps.items;
+
+import net.minecraftforge.fml.common.registry.GameRegistry;
+import net.minecraftforge.fml.relauncher.Side;
+import net.minecraftforge.fml.relauncher.SideOnly;
+
+public class ModItems {
+
+    @GameRegistry.ObjectHolder("meecreeps:creepcube")
+    public static CreepCubeItem creepCubeItem;
+
+    @GameRegistry.ObjectHolder("meecreeps:minicube")
+    public static MiniCubeItem miniCubeItem;
+
+    @GameRegistry.ObjectHolder("meecreeps:portalgun")
+    public static PortalGunItem portalGunItem;
+
+    @GameRegistry.ObjectHolder("meecreeps:emptyportalgun")
+    public static EmptyPortalGunItem emptyPortalGunItem;
+
+    @GameRegistry.ObjectHolder("meecreeps:projectile")
+    public static ProjectileItem projectileItem;
+
+    @GameRegistry.ObjectHolder("meecreeps:cartridge")
+    public static CartridgeItem cartridgeItem;
+
+    @GameRegistry.ObjectHolder("meecreeps:portal_gun_station_caller")
+    public static PortalGunStationControllerItem portalGunStationControllerItem;
+
+    @SideOnly(Side.CLIENT)
+    public static void initModels() {
+        creepCubeItem.initModel();
+        miniCubeItem.initModel();
+        portalGunItem.initModel();
+        emptyPortalGunItem.initModel();
+        projectileItem.initModel();
+        cartridgeItem.initModel();
+        portalGunStationControllerItem.initModel();
+
+    }
+
+}

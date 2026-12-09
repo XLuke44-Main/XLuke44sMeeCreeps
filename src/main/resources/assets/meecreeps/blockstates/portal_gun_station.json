@@ -1,0 +1,67 @@
+{
+  "variants": {
+    "facing=north,station_state=empty": {
+      "model": "meecreeps:portal_station_empty"
+    },
+    "facing=north,station_state=connected": {
+      "model": "meecreeps:portal_station_connected"
+    },
+    "facing=north,station_state=ui": {
+      "model": "meecreeps:portal_station_ui"
+    },
+    "facing=north,station_state=active": {
+      "model": "meecreeps:portal_station_active"
+    },
+    "facing=east,station_state=empty": {
+      "model": "meecreeps:portal_station_empty",
+      "y": 90
+    },
+    "facing=east,station_state=connected": {
+      "model": "meecreeps:portal_station_connected",
+      "y": 90
+    },
+    "facing=east,station_state=ui": {
+      "model": "meecreeps:portal_station_ui",
+      "y": 90
+    },
+    "facing=east,station_state=active": {
+      "model": "meecreeps:portal_station_active",
+      "y": 90
+    },
+    "facing=south,station_state=empty": {
+      "model": "meecreeps:portal_station_empty",
+      "y": 180
+    },
+    "facing=south,station_state=connected": {
+      "model": "meecreeps:portal_station_connected",
+      "y": 180
+    },
+    "facing=south,station_state=ui": {
+      "model": "meecreeps:portal_station_ui",
+      "y": 180
+    },
+    "facing=south,station_state=active": {
+      "model": "meecreeps:portal_station_active",
+      "y": 180
+    },
+    "facing=west,station_state=empty": {
+      "model": "meecreeps:portal_station_empty",
+      "y": 270
+    },
+    "facing=west,station_state=connected": {
+      "model": "meecreeps:portal_station_connected",
+      "y": 270
+    },
+    "facing=west,station_state=ui": {
+      "model": "meecreeps:portal_station_ui",
+      "y": 270
+    },
+    "facing=west,station_state=active": {
+      "model": "meecreeps:portal_station_active",
+      "y": 270
+    },
+    "inventory": {
+      "model": "meecreeps:portal_station_empty"
+    }
+  }
+}
